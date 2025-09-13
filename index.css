@@ -1,0 +1,1738 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+
+body{
+	padding: 0;
+	margin: 0;
+}
+
+.header{
+	position: relative;
+}
+
+.header-1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+	width: 100%;
+	height: 36px;
+	background: rgba(0, 0, 0, 1);
+}
+
+.header-1 p{
+	color: white;
+	font-weight: 500;
+	font-size: 15px;
+	font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.header-2{
+  width: 100%;
+  height: 62px;
+  background: rgba(251, 243, 216, 1);
+}
+
+.header-2 img{
+	position: absolute;
+	top: 46px;
+	left: 60.77px;
+	width: 159.45594787597656px;
+	height: 42px;
+}
+
+.header-3{
+	cursor: pointer;
+}
+
+.navbar {
+  position: absolute;
+  top: 55px;
+  left: 357px;
+  width: 725px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 29px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  position: relative; 
+}
+
+.navbar a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  font-size: 18px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.navbar a:hover:not(.sub-container a) {
+  color: blue;
+}
+
+.sub-container {
+  display: none;
+  position: absolute;
+  top: 37px;
+  left: -60px;
+  width: 850px;
+  background: rgba(255, 246, 215, 1);
+  border-radius: 10px;
+  padding: 20px;
+  box-sizing: border-box;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+  z-index: 10;
+  flex-direction: column;
+}
+
+.navbar ul li:hover .sub-container {
+  display: flex;
+}
+
+
+.nav {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  margin-left: 120px;
+}
+
+.nav a {
+  background: white;
+  border: 1px solid black;
+  border-radius: 50px;
+  padding: 10px 20px;
+  font-weight: 400;
+  font-size: 18px;
+  text-decoration: none;
+  color: black;
+  font-family: 'windsor_bt', sans-serif;
+}
+
+.nav a:hover,
+.nav a:focus {
+  background: rgba(255, 215, 60, 1);
+}
+
+
+.box {
+  display: flex;
+  gap: 19px;
+  flex-wrap: wrap;
+}
+
+.part-1 {
+  width: 180px;
+  margin-top: 20px;
+  margin-left: 8px;
+}
+
+.part-1 h3 {
+  font-weight: 400;
+  font-size: 14px;
+  margin-top: 10px;
+  font-family: 'windsor_bt', sans-serif;
+}
+
+
+.hv-btn {
+  display: flex;
+  justify-content: center;
+}
+
+.hv-btn button {
+  width: 172px;
+  height: 46px;
+  border: 2px solid black;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 18px;
+  background: white;
+  transition: 0.2s ease-in;
+  color: black;
+  margin: 20px 0 0 0;
+  cursor: pointer;
+  box-sizing: border-box;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.hv-btn button:hover {
+  background: black;
+  color: white;
+}
+
+
+.header-3{
+	position: absolute;
+	width: 198.19412231445312px;
+	height: 28.213476181030273px;
+	top: 56px;
+	left: 1152px;
+	box-sizing: border-box;
+}
+
+.header-3 .p-c{
+	width: 83.57874298095703px;
+	height: 20px;
+}
+
+.header-3 img{
+	width: 24px;
+	height: 24px;
+}
+
+.container{
+	position: relative;
+	width: 100%;
+	height: 667px;
+	background: rgba(255, 215, 60, 1);
+}
+
+.paragraph{
+	position: absolute;
+	width: 597px;
+	height: 236px;
+	top: 138px;
+	left: 61px;
+  float: left;
+  font-family: 'windsor_bt', sans-serif;
+}
+
+.paragraph h1{
+	font-size: 54px;
+	font-weight: 400;
+	letter-spacing: -5px;
+}
+
+.lins{
+	position: absolute;
+	width: 445px;
+	height: 173px;
+	top: 416px;
+	left: 61px;
+	gap: 26px;
+}
+
+.lins ul{	 
+  list-style: none; 
+  list-style-image: url("../images/tick.png");
+  background-size: 16px;
+  margin-left: 20px;
+}
+
+.lins li{
+	margin-bottom: 10px;
+    font-weight: 600;
+    font-size: 18px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.lins li strong{
+	color: blue;
+	font-weight: 600;
+    font-size: 18px;
+}
+
+.btn{
+   position: relative;
+   top: 15px;
+   right: 40px;
+   width: 172px;
+	height: 52px;
+}
+
+
+.btn button{
+	position: absolute;
+	top: 500px;
+	right: 24px;
+	bottom: 16px;
+	left: 102px;
+	width: 172px;
+	height: 52px;
+	border-radius: 10px;
+	gap: 11px;
+	background: rgba(31, 18, 210, 1);	
+	border: none;
+	transition: 0.2s ease-in;
+}
+
+.btn button h2{
+	font-size: 17px;
+	font-weight: 700;
+	color: white;
+	margin-right: 40px;
+	margin-bottom: 5px;
+	font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.btn button:hover{
+	background: black;
+}
+
+.btn img{
+	position: absolute;
+	top: 505px;
+	right: 24px;
+	bottom: 16px;
+	height: 40px;
+	width: 40px;
+	left: 230px;
+}
+
+.images{
+	position: absolute;
+	top: 0;
+	right: 0;
+}
+
+.images-2{
+	position: absolute;
+	bottom: 0;
+	right: 0;
+}
+
+.footer{
+	position: absolute;
+	bottom: -90px;
+	width: 100%;
+	height: 90px;
+	background: #FBF3D8;
+	box-sizing: border-box;
+	display: flex;
+	gap: 5px;
+	align-items: center;
+	border-top: 2px solid black;
+	border-bottom: 2px solid black;
+}
+
+.ftr-1{
+	display: flex;
+	gap: 5px;
+	width: 400px;
+	margin-left: 20px;
+}
+
+
+.ftr-1 h2{
+	margin-top: 8px;
+	font-weight: 400;
+	font-family: 'windsor_bt', sans-serif;
+}
+
+.ftr-1 img{
+   width: 40px;
+   height: 40px;
+}
+
+
+.pag-2{	
+	width: 100%;
+	height: 1220px;
+	background: rgba(255, 246, 215, 1);
+}
+
+.pg-titel{	
+	position: relative;
+	top: 170px;
+	left: 230px;
+	padding: 5px 40px;
+	box-sizing: border-box;
+	width: 842px;
+	height: 225px;
+}
+
+.pg-titel h2{
+	text-align: center;
+	color: black;
+	font-weight: 500;
+	font-size: 48px;
+	font-family: 'windsor_bt', sans-serif;
+}
+
+.pg-btn{
+	position: absolute;
+	bottom: -5px;
+	left: 300px;
+  width: 275px;
+	height: 75px;
+	border: 1px solid black;
+	border-radius: 50px;
+	padding: 5px;
+	box-sizing: border-box;
+	display: flex;
+	gap: 5px;             
+  align-items: center;
+  justify-content: center;  
+}
+
+.pg-btn a{
+	text-decoration: none;
+	color: black;
+	width: 130px;
+	height: 65px;
+	border-radius: 50px 50px 50px 50px;
+	text-align: center;
+	align-content: center;
+	box-sizing: border-box;
+	
+}
+
+.pg-btn a p{
+	font-weight: 400;
+	font-size: 18px;
+	font-family: 'windsor_bt', sans-serif;
+}
+
+.pg-btn a:hover{
+	background: rgba(255, 215, 60, 1);
+}
+
+.pg-btn a:focus{
+	background: rgba(255, 215, 60, 1);
+}
+
+.pg-box{
+	position: relative;
+	display: flex;
+	top: 190px;
+	left: 65px;
+	width: 1214px;
+	height: 587px;
+	gap: 21px;
+	margin-top: 40px;
+}
+
+.pg-1{
+	width: 392px;
+	height: 587px;
+}	
+
+.pg-pic{
+	width: 392px;
+	height: 381px;
+	border-radius: 23px;
+	background: rgba(255, 255, 255, 1);
+}
+
+.pg-pic img{
+	margin-top: 7px;
+	margin-left: 11px;
+	margin-right: 3px;
+}
+
+.pg-pic h3{
+	float: left;
+	margin-left: 13px;
+	font-size: 14px;
+	font-weight: 700;
+	font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.pg-pic h3 img{
+   position: relative;
+   top: 5px;
+}
+
+
+.pg-data{
+	width: 350px;
+	height: 185px;
+	margin-top: 18px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.pg-data h2{
+	width: 350px;
+	height: 28px;
+	font-weight: 400;
+	font-size: 28px;
+	font-family: 'windsor_bt', sans-serif;
+}
+
+.pg-data p{
+	width: 350px;
+	height: 48px;
+	margin-top: 10px;
+	font-weight: 500;
+	font-size: 14px;
+	line-height: 24px;
+	font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.pg-data img{
+	margin-top: 5px;
+	margin-right: 200px;
+}
+
+.pg-data h1{
+	float: left;
+	width: 100px;
+	height: 47px;
+	margin-top: 28px;
+	font-weight: 900;
+	font-size: 31px;
+	font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.pg-data button{
+	float: right;
+	width: 216px;
+	height: 46px;
+	margin-top: 26px;
+	background: rgba(31, 18, 210, 1);
+	border-radius: 10px;
+	border: none;
+	transition: 0.2s ease-in;
+}
+
+.pg-data button h3{
+	color: white;
+	font-size: 17px;
+	font-weight: 600;
+	font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.pg-data button:hover{
+	background: black;
+}
+
+.pg-button {
+	position: relative;
+	justify-content: center;
+	width: 350px;
+	height: 58px;
+	top: 250px;
+	left: 39%;
+	border-radius: 50px 50px 50px 50px; 
+	background: rgba(255, 216, 57, 1);
+	border: none;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 50px;
+  box-sizing: border-box;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  transition: 0.2s ease-in;
+}
+
+.pg-button:hover{
+	background: black;
+	color: white;
+	font-weight: 500;
+}
+
+
+.pg-3{
+	position: relative;
+	width: 100%;
+	height: 1000px;
+  background: rgba(255, 246, 215, 1);
+  box-sizing: border-box;
+  
+}
+
+.pg-3-container{
+	position: absolute;
+	width: 100%;
+	height: 858px;
+	box-sizing: border-box;
+	background: rgba(255, 246, 215, 1);
+	border-top: 1px solid black;
+	border-bottom: 1px solid black;
+  top: 50px;
+  overflow: hidden;
+  
+}
+
+.pic-man3 img{
+	position: absolute;
+	top: 0;
+	right: 0;
+  border-left: 1px solid black;
+}
+
+.titel-pg3 h1{
+	position: absolute;
+	width: 432px;
+	height: 62px;
+	top: 78px;
+	left: 61px;
+	font-weight: 400;
+	font-size: 44px;
+	font-family: 'windsor_bt', sans-serif;
+}
+
+.titel-pg3 p{
+	position: absolute;
+	width: 536px;
+	height: 72px;
+	top: 160px;
+	left: 66px;
+	font-weight: 500;
+	line-height: 24px;
+	font-size: 16px;
+	font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.p-h4 p{
+	position: relative;
+	top: 390px;
+	width: 508px;
+	height: 27px;
+	font-weight: 700;
+	font-size: 21px;
+	border-top: 1px solid black;
+	padding: 30px  60px;
+	transition: 0.2s ease-in;
+	font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.befor-pg3 h4 {
+	font-weight: 500;
+	font-size: 14px;
+  display: block;
+  position: absolute;
+  top: 430px;
+  left: -100%;
+  transition: 0.3s ease;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.befor-pg3 p:hover + h4 {
+  left: 63px;
+}
+
+
+
+.befor-pg3 p:hover{
+	transform: translateY(-30px);
+
+}
+
+
+.first-word{
+	color: rgba(0, 0, 0, 1);
+	font-weight: 400;
+	font-size: 18px;
+	font-family: Plus Jakarta Sans;
+	margin-right: 10px;
+}
+
+.pag-4{
+	width: 100%;
+	height: 800px;
+	box-sizing: border-box;
+	background: rgba(255, 246, 215, 1);
+}
+
+.stor-logo img{
+   width: 1300px;
+   margin-left: 20px;
+}
+
+.container-pg4{
+	position: relative;
+	display: flex;
+	width: 1086.5089111328125px;
+	height: 519px;
+	top: 70px;
+	left: 179.25px;
+}
+
+.container-pg4 img:not([alt="girl-1"]) {
+  position: absolute;
+  top: 63.72px;
+  left: 267.35px;
+}
+
+.container-pg4 .paper{
+  position: absolute;
+  top: 40px;
+  border-radius: 20px;
+  right: -20px;
+	width: 492px;
+	height: 470px;
+	background: rgba(255, 255, 255, 1);
+	padding: 25px;
+	box-sizing: border-box;
+}
+
+.paper h2{
+	width: 393px;
+	height: 66px;
+	position: relative;
+	top: 20px;
+	font-size: 24px;
+	font-weight: 400;
+	font-family: 'windsor_bt', sans-serif;
+}
+
+.paper p{
+	font-family: Plus Jakarta Sans;
+	font-weight: 500;
+	font-size: 15px;
+	line-height: 27px;
+	margin-top: px;
+}
+
+.paper h3{
+	font-size: 22px;
+	font-weight: 500;
+	font-family: 'windsor_bt', sans-serif;
+	margin-top: 30px;
+}
+
+ .p-2{
+	margin-top: 15px;
+}
+
+
+.paper img[alt="stan"] {
+  position: relative;
+  left: 0;
+  top: 7px;
+}
+
+.paper span{
+	font-family: Plus Jakarta Sans;
+	font-weight: 500;
+	font-size: 16px;
+	line-height: 27px;
+	margin-top: 30px;
+	display: block;
+	color: gray;
+}
+
+
+.pag-5 {
+  width: 100%;
+  height: 954px;
+  background: rgba(255, 215, 60, 1);
+  box-sizing: border-box;
+}
+
+.container-pg5 {
+  position: relative;
+  width: 720px;
+  height: 632px;
+  top: 86px;
+  left: 360px;
+}
+
+.container-pg5 h1 {
+  font-size: 48px;
+  font-weight: 500;
+  font-family: 'windsor_bt', sans-serif;
+  text-align: center;
+}
+
+.tabel-pg5 {
+  position: relative;
+  width: 740px;
+  height: 433px;
+  top: 50px;
+  border: none;
+  box-sizing: border-box;
+}
+
+.compare-table {
+  width: 100%;
+  height: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 5px;
+  vertical-align: top;
+}
+
+th {
+  width: 70%;
+  font-family: 'windsor_bt', sans-serif;
+}
+
+td {
+  width: 12%;
+  font-family: 'windsor_bt', sans-serif;
+}
+
+.table-heading {
+  font-weight: 700;
+  font-size: 21px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  text-align: start;
+  padding: 20px 15px;
+  border-bottom: 1px solid black;
+}
+
+.data-yes {
+  font-weight: 500;
+  font-size: 14px;
+  text-align: center;
+  padding: 20px 15px;
+  background: white;
+}
+
+tr:first-child .data-yes {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+tr:last-child .data-yes {
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+.data-no{
+  font-weight: 500;
+  font-size: 14px;
+  text-align: center;
+  padding: 20px 15px;
+  border-bottom: 1px solid black;
+}
+
+.data-no-bdr{
+  font-weight: 500;
+  font-size: 14px;
+  text-align: center;
+  padding: 20px 15px;
+  
+}
+
+
+.btn-pg5 button {
+  position: relative;
+  top: 255px;
+  left: 260px;
+  width: 224px;
+  height: 71px;
+  border-radius: 40px 40px 40px 40px;
+  text-align: center;
+  border: none;
+  font-weight: 600;
+  font-size: 20px;
+  font-family: Plus Jakarta Sans, sans-serif;
+  transition: 0.2s ease-in;
+}
+
+.btn-pg5 button:hover {
+  background: blue;
+  color: white;
+  font-weight: 700;
+}
+
+
+.pag-6{
+	width: 100%;
+	height: 780px;
+	background: rgba(255, 246, 215, 1);
+}
+
+.container-pg6{
+	position: relative;
+	width: 1200px;
+	height: 660px;
+	box-sizing: border-box;
+  top: 80px;
+  left: 85px;
+}
+
+.container-pg6 h1{
+	text-align: center;
+	font-size: 48px;
+	font-weight: 400;
+	font-family: 'windsor_bt', sans-serif;
+}
+
+.videos{
+	position: absolute;
+  display: flex;
+	gap: 10px;
+	top: 185px;
+	width: 100%;
+	height: 473px;
+	margin-top: 18px;
+	box-sizing: border-box;
+  
+}
+
+.videos video{
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.videos .vd-1{
+	width: 320px;
+	height: 467px;
+	border-radius: 15px;
+	overflow: hidden;
+}
+
+.vd-1 .p-1{
+	width: 99%;
+	height: 396px;
+}
+
+.vd-1 .p-2{
+	width: 99%;
+	height: 66px;
+	background: white;
+	text-align: center;
+	align-content: center;
+	font-size: 21px;
+	font-weight: 400;
+	font-family: 'windsor_bt', sans-serif;
+	margin: 0;
+}
+
+.pag-7{
+	width: 100%;
+	height: 619px;
+	background: rgba(31, 18, 210, 1);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.container-pg7{
+	width: 1304px;
+	min-height: 446px;
+}
+
+.titels-pg7{
+	width: 1171px;
+	height: 240px;
+	margin: 0 auto;
+	padding: 20px;
+	box-sizing: border-box;
+
+}
+
+.titels-pg7 h2{
+	font-weight: 400;
+	font-size: 48px;
+	color: white;
+	font-family: 'windsor_bt', sans-serif;
+	text-align: center;
+}
+
+.titels-pg7 p{
+	font-weight: 400;
+	font-size: 18px;
+	color: white;
+	font-family: Plus Jakarta Sans, sans-serif;
+	text-align: justify;
+	text-align-last: center;
+	margin-top: 40px;
+}
+
+.logo-pg7{
+	display: flex;
+	width: 1200px;
+	min-height: 150.22215270996094px;
+	gap: 31px;
+	box-sizing: border-box;
+	position: relative;
+	margin:66px auto 0 auto;
+	box-sizing: border-box;
+	
+}
+
+.p-img{
+  min-width: 150px;
+  min-height: 147px;
+  padding: 5px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;   
+  text-align: center; 
+}
+
+.p-img p{
+	font-weight: 400;
+	font-size: 18px;
+	font-family: Plus Jakarta Sans, sans-serif;
+	color: white;
+	margin-top: 5px;
+} 
+
+.pag-8{
+	width: 100%;
+	height: 800px;
+	padding: 70px 0;
+	background: rgba(255, 246, 215, 1);
+	background-image: url(../images/Rectangle.png);
+	background-repeat: no-repeat;   
+  background-position: center;
+}
+
+.pag-8 h2{
+	font-weight: 400;
+	font-size: 48px;
+	font-family: 'windsor_bt', sans-serif;
+	text-align: center;
+}
+
+.container-pg8{
+	position: relative;
+	width: 1233px;
+	height: 661px;
+	margin: 92px auto;
+	box-sizing: border-box;
+}
+
+.data-pg8{
+	position: absolute;
+	width: 255px;
+	height: 70px;
+	border: 2px solid black;
+	border-radius: 40px;
+	padding: 3px;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	background: white;
+}
+
+.data-pg8:nth-child(1){
+	left: 130px;
+	top: 20px;
+}
+
+.data-pg8:nth-child(2){
+	left: 70px;
+	top: 140px;
+}
+
+.data-pg8:nth-child(3){
+	left: 90px;
+	top: 280px;
+}
+
+.data-pg8:nth-child(4){
+	left: 140px;
+	top: 400px;
+}
+
+.data-pg8:nth-child(5){
+	right: 160px;
+	top: 20px;
+}
+
+.data-pg8:nth-child(6){
+	right: 100px;
+	top: 140px;
+}
+
+.data-pg8:nth-child(7){
+	right: 170px;
+	top: 400px;
+}
+
+.data-pg8:nth-child(8){
+	right: 120px;
+	top: 280px;
+}
+
+
+.container-pg8 img{
+	width: 70px;
+	height: 70px;
+}
+
+.container-pg8 p{
+	font-weight: 600;
+	font-size: 16px;
+	font-family: Plus Jakarta Sans, sans-serif; 
+}
+
+.button-pg8{
+	position: absolute;
+	top: 544px;
+	left: 45%;
+	width: 110px;
+  height: 17px;
+  border-radius: 35px 35px 35px 35px;
+  border: none;
+  background: blue;       
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 32px;    
+  gap: 10px;
+  cursor: pointer;
+  transition: 0.2s ease-in;
+  
+}
+
+.button-pg8 a{
+	font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;        
+  font-size: 16px;
+  line-height: 48px;
+  text-transform: capitalize;
+  text-decoration: none;   
+  color: white;    
+}
+
+
+.button-pg8:hover{
+	background: black;
+}
+
+.pag-9{
+	width: 100%;
+	height: 837px;
+	background: rgba(255, 255, 255, 1);
+	padding: 80px 55px;
+	box-sizing: border-box;
+}
+
+.pag-9 h2{
+	font-size: 48px;
+	font-weight: 400;
+	font-family: 'windsor_bt', sans-serif;
+	text-align: center;
+}
+
+
+.navbar-pg9{
+	width: 100%;
+	align-items: center;
+	margin-top: 15px;
+	display: flex;
+	justify-content: center;
+	gap: 10px;
+}
+
+.navbar-pg9 a{
+	width: auto;
+	font-weight: 500;
+	font-size: 15px;
+	font-family: "Plus Jakarta Sans", sans-serif;
+	text-decoration: none;
+	color: black;
+	background: rgba(245, 245, 245, 1);
+	padding: 10px 20px;
+	border-radius: 50px;
+	text-transform: capitalize;
+	transition:all 0.25s ease;
+}
+
+.navbar-pg9 a:hover{
+	color: white;
+	background: blue;
+}
+
+.data-pg9{
+	width: 100%;
+	height: auto;
+	margin-top: 40px;
+	box-sizing: border-box;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+
+.block-pg9{
+	width: 305px;
+	height: auto;
+	box-shadow: 0 6px 12px rgba(0, 0, 0, 0.6);
+	box-sizing: border-box;
+	border-radius: 15px;
+	overflow: hidden;
+}
+
+.hover-pick{
+	position: relative;
+	width: 100%;
+	height: 270px;
+	box-sizing: border-box;
+	overflow: hidden;
+	object-fit: cover;
+}
+
+.hover-pick img{
+	position: absolute;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	box-sizing: border-box;        
+  transition:all 0.5s ease; 
+}
+
+
+.hover-pick:hover .man-pick{
+	opacity: 1;
+	transform: scale(1.1);
+}
+
+.hover-pick:hover .hover-img{
+	opacity: 0;
+	transform: scale(1);
+}
+
+.block-data{
+	position: relative;
+	width: 100%;
+	height: 154px;
+	padding: 7px;
+	box-sizing: border-box;
+ 
+}
+
+.block-data h3{
+	font-weight: 400;
+	font-size: 18px;	
+	font-family: 'windsor_bt', sans-serif;
+}
+
+.block-data p{
+	width: 100%;
+	font-weight: 500;
+	font-size: 14px;
+	line-height: 20px;
+	font-family: "Plus Jakarta Sans", sans-serif;
+	margin-top: 5px;
+}
+
+
+.block-data h2{
+	font-weight: 400;
+	font-size: 26px;
+	text-align: start;
+	margin-top: 10px;
+	color: rgba(31, 18, 210, 1);	
+	font-family: 'windsor_bt', sans-serif;	
+}
+
+.block-data img[alt="Group-8"]{
+    position: absolute;
+    top: 30px;
+    left: 192px;
+}
+
+.button {
+	display: flex;
+	width: 144px;
+	height: 61px;
+	background: rgba(31, 18, 210, 1);
+	align-items: center;
+	justify-content: center;
+	margin: 80px auto 0 auto;
+	border-radius: 30px;
+	transition: all .2s ease;
+}
+
+.button a{
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 18px;
+  color: white;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.button:hover{
+	background: yellow;
+}
+
+.button:hover a{
+	color: black;
+}
+
+.pag-10{
+	width: 100%;
+	height: 993px;
+	background: rgba(255, 215, 60, 1);
+	padding: 70px 15px;
+	box-sizing: border-box;
+}
+
+.pag-10 img[alt="5-star"]{
+	width: 157.5px;
+	height: 30px;
+	display: block;
+	margin:0 auto;
+}
+
+.pag-10 h2{
+	width: 605px;
+	height: 62px;
+	font-size: 48px;
+	font-weight: 400;
+	font-family: 'windsor_bt', sans-serif;	
+	text-align: center;
+	margin: 20px auto;
+}
+
+.pag-10 p{
+	width: 605px;
+	height: 24px;
+	font-size: 16px;
+	font-weight: 400;
+	font-family: "Plus Jakarta Sans", sans-serif;
+	text-align: center;
+	margin: 0 auto;
+}
+
+.conatiner-pg10{
+	width: 100%;
+	height: 551px;
+	margin-top: 40px;
+	box-sizing: border-box;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 40px;
+}
+
+.block-pg10{
+	position: relative;
+	width: 357px;
+	height: 100%;
+	border: 3px solid black;
+	border-radius: 25px;
+	padding: 20px 25px;
+	box-sizing: border-box;
+	background: rgba(255, 255, 255, 1);
+}
+
+.block-pg10 img{
+	position: absolute;
+	top: 26px;
+	left: 96px;
+}
+
+.block-pg10 p{
+	position: absolute;
+	width: 305px;
+	height: 216px;
+	top: 268.84px;
+	left: 26px;
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 20px;
+	word-spacing: 1px;
+	font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.block-pg10 h3{
+	position: absolute;
+	width: 136px;
+	height: 17px;
+	top: 490px;
+	left: 110px;
+	font-weight: 400;
+	font-size: 17px;
+	font-family: 'windsor_bt', sans-serif;	
+}
+
+.block2-pg10{
+	position: relative;
+	width: 357px;
+	height: 474px;
+	border: 3px solid black;
+	border-radius: 25px;
+	padding: 20px 25px;
+	box-sizing: border-box;
+	background: rgba(255, 255, 255, 1);
+}
+
+.block3-pg10{
+	position: relative;
+	width: 357px;
+	height: 522px;
+	border: 3px solid black;
+	border-radius: 25px;
+	padding: 20px 25px;
+	box-sizing: border-box;
+	background: rgba(255, 255, 255, 1);
+}
+
+.block2-pg10 img{
+	position: absolute;
+	width: 165px;
+	height: 215px;
+	top: 26.16px;
+	left: 96px;
+}
+
+.block2-pg10 p{
+	position: absolute;
+	width: 305px;
+	height: 144px;
+	top: 269px;
+	left: 26px;
+	line-height: 20px;
+	word-spacing: 1px;
+	font-weight: 600;
+	font-size: 16px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.block2-pg10 h3{
+	position: absolute;
+	font-weight: 400;
+	font-size: 16px;
+  top: 413px;
+  left: 106px;
+  font-family: 'windsor_bt', sans-serif;	
+}
+
+.block3-pg10 img{
+	position: absolute;
+	width: 165px;
+	height: 215px;
+	top: 26px;
+	left: 96px;
+	height: 215px;
+	
+}
+
+.block3-pg10 p{
+	position: absolute;
+	width: 305px;
+	height: 192px;
+	top: 269px;
+	left: 26px;
+	line-height: 20px;
+	word-spacing: 1px;
+	font-weight: 600;
+	font-size: 16px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.block3-pg10 h3{
+	position: absolute;
+	font-weight: 400;
+	font-size: 16px;
+  top: 465px;
+  left: 113px;
+  font-family: 'windsor_bt', sans-serif;
+  text-align: center;	
+}
+
+.pg10-footer{
+	color: white;
+	margin-top: 50px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+  gap: 3px;
+}
+
+.pg10-footer img{
+	color: white;
+}
+
+
+.pg10-footer h3{
+	font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  color: black;
+}
+
+.pag-11{
+	width: 100%;
+	height: 638px;
+	padding: 70px 0;
+	border-bottom: 1px solid black;	
+	background:  rgba(255, 246, 215, 1);
+}
+
+.pag-11 h1{
+	width: 550px;
+	height: 124px;
+	font-weight: 400;
+	font-size: 48px;
+	margin: 0 auto 20px auto;
+	text-align: center;
+	line-height: 1.3;
+	font-family: 'windsor_bt', sans-serif;
+}
+
+.pag-11 p{
+	width: 500px;
+	height: 20px;
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 1.3;
+	text-align: center;
+	font-family: "Plus Jakarta Sans", sans-serif;
+	margin: 0 auto;
+}
+
+.container-pg11{
+	width: 1000px;
+	height: 395px;
+	margin: 70px auto 0 auto;
+	overflow: hidden;
+	background:  rgba(255, 246, 215, 1);
+	display: grid;
+	grid-gap: 16px;
+	grid-template-columns: repeat(5, 1fr);
+	grid-template-rows: repeat(2, 1fr);
+}
+
+.block-1:nth-child(1){
+	grid-column: 1 / 3;
+	grid-row: 1 / 3;
+}
+
+.block-1{
+	position: relative;
+	border-radius: 14px;
+	overflow: hidden;
+	width: 100%;
+	height: 100%;
+}
+
+.grid-hover{
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	left: 0;
+	opacity: 0;
+	background: rgba(0, 0, 0, 0.5);
+  transition: opacity .2s ease-in-out;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.grid-hover > img{
+	width: 50px;
+	height: 50px;
+	
+}
+
+.block-1:hover .grid-hover{
+	opacity: 1;
+}
+
+.pag-12{
+	width: 100%;
+	height: 676px;
+	background: rgba(255, 246, 215, 1);
+
+	display: flex;
+	/*flex-wrap: wrap;*/
+	flex-direction: column;
+	gap: 20px;
+	align-items: center;
+}
+
+.conatiner-pg12{
+  min-width: 1316.5px;
+  height: 224px;
+  margin-top: 50px;
+  display: flex;
+	flex-wrap: wrap;
+	gap: 30px;
+}
+
+.paragraph-container{
+	width: 375px;
+	height: 214px;
+}
+
+.paragraph-container p{
+	font-size: 16px;
+	font-weight: 500;
+	line-height: 150%;
+	font-family: Plus Jakarta Sans, sans-serif;
+}
+
+.navbar-pg12{
+	max-width: 441px;
+	width: auto;
+	height: 139px;
+	display: flex;
+	flex-wrap: wrap;
+	box-sizing: border-box;
+}
+
+
+
+.nav-1{
+	width: 136px;
+	min-width:  125px;
+	text-align: center;
+}
+
+.navbar-pg12 h1{
+	min-width: 136px;
+	width: auto;
+	min-height: 22px;
+	height: auto;
+	font-weight: 500;
+	font-size: 20px;	
+	line-height: 170%;
+	font-family: Plus Jakarta Sans, sans-serif;
+	color: rgba(31, 18, 211, 1);
+
+}
+
+.navbar-pg12 p{
+	width: 136px;
+	height: 22px;
+	font-weight: 500;
+	font-size: 16px;	
+	margin-top: 12px;
+	font-family: Plus Jakarta Sans, sans-serif;
+	cursor: pointer;
+}
+
+.navbar-pg12 p:hover{
+	text-decoration: underline;
+}
+
+.search-bar{
+	width: 370px;
+	height: 187px;
+	padding: 5px;
+	box-sizing: border-box;
+	margin-left: 60px;
+}
+
+.search-bar p{
+	width: 351;
+	height: 34px;
+	font-weight: 500;
+	font-size: 18px;
+	margin-bottom: 35px;
+	font-family: Plus Jakarta Sans, sans-serif;
+}
+
+.search-bar input{
+	width: 98%;
+	height: 50px;
+	border-radius: 10px;
+	margin: 0 auto;
+	border: none;
+	padding: 15px;
+	box-sizing: border-box;
+	cursor: pointer;
+	font-size: 18px;
+	font-family: Plus Jakarta Sans, sans-serif;
+	outline: none;
+}
+
+::placeholder{
+	font-family: Plus Jakarta Sans, sans-serif;
+	font-size: 16px;
+	font-weight: 500;
+	color: lightgray;
+}
+
+.search-bar button{
+	width: 351px;
+	height: 50px;
+	border-radius: 10px;
+	background: rgba(217, 79, 121, 1);
+	margin-top: 10px;
+	border: none;
+	font-family: 'windsor_bt', sans-serif;
+	font-size: 16px;
+	font-weight: 400;
+	color: white;
+	transition:all .40s ease;
+	cursor: pointer;
+}
+
+.search-bar button:hover{
+  background: rgba(31, 18, 211, 1);
+}
+
+.cotainer2-pag12{
+	width: 1310px;
+	height: 77px;
+	display: flex;
+	gap: 184px;
+	align-items: center;
+}
+
+.block1-pg12{
+	width: 491px;
+	min-height: 60px;
+	height: auto;
+	box-sizing: border-box;
+	display: flex;
+	gap: 88px;
+	align-items: center;
+}
+
+.boock-part1{
+	width: 270px;
+	height: 100%;
+	box-sizing: border-box;
+	display: grid;
+	grid-template-columns: repeat(5, 1fr);
+	grid-template-rows: repeat(2, 1fr);
+	grid-gap: 10px;
+	object-fit: cover;
+}
+
+.boock-part1 img{
+	width: 100%;
+	height: 100%;
+}
+
+.boock-part1 img:nth-child(9) {
+	height: 90%;
+	width: 90%;
+  grid-column: span 2;
+}
+
+.block-part2{
+	width: 136px;
+	height: 32px;
+	box-sizing: border-box;
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	grid-template-rows: repeat(1, 1fr);
+	grid-gap: 20px;
+  object-fit: cover;
+  overflow: hidden;
+}
+
+.block-part2 img{
+	width: 100%;
+	height: 100%;
+	cursor: pointer;
+}
+
+img[alt="footer-main-logo"]{
+	width: 100%;
+	margin-top: 75px;
+}
+
+
+
+
+
+
+
+
+
+
+
